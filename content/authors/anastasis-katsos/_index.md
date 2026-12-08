@@ -60,7 +60,7 @@ social:
    link: 'https://akatsos.github.io'
  - icon: envelope
    icon_pack: fas
-   link: 'mailto:anastasis.katsos@gmail.com'
+   link: 'mailto:akatsos@mail.ntua.gr'
  #- icon: twitter
  #  icon_pack: fab
  #  link: https://twitter.com/...

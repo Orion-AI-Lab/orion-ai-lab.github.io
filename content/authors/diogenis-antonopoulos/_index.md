@@ -59,6 +59,9 @@ social:
  #- icon: globe
  #  icon_pack: fa
  #  link: 'https://akanksha-ahuja.github.io/'
+ - icon: envelope
+   icon_pack: fas
+   link: 'mailto:diogenis.antonopoulos@gmail.com'
  - icon: github
    icon_pack: fab
    link: 'https://github.com/Luisdio1'

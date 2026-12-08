@@ -52,7 +52,7 @@ social:
     link: 'https://elenisaka.github.io/'
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:esaka395@gmail.com'
+    link: 'mailto:esaka@mail.ntua.gr'
   - icon: github
     icon_pack: fab
     link: https://github.com/EleniSaka
