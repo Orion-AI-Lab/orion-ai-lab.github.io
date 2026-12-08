@@ -15,6 +15,7 @@ tutorials:
     event_url: 'https://www.2024.ieeeigarss.org/tutorials.php#tut6'
   - title: 'Deep Learning for Monitoring and Forecasting Natural Hazards with Earth Observation Data'
     event: 'IEEE IGARSS 2023'
+    logo: igarss2023.png
     place: 'Pasadena, USA'
     date: 'July 2023'
     presenters: [nikolaos-ioannis-bountos, ioannis-prapas, spyros-kondylatos, maria-sdraka, ioannis-papoutsis]
