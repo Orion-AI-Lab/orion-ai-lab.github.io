@@ -13,7 +13,9 @@ sections:
       user_groups:
         - Principal Investigator
         - Senior & postdoc scientists
-        - Core team
+        - PhD students
+        - ML engineers
+        - Project managers
         - Adjunct researchers
         - Alumni
         

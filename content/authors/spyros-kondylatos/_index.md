@@ -19,7 +19,7 @@ last_name: Kondylatos
 superuser: true
 
 # Role/position
-role: PhD Candidate
+role: PhD, now Senior Scientist @ DHI
 
 # Organizations/Affiliations
 organizations:

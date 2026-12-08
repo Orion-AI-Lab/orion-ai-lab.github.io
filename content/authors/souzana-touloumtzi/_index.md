@@ -81,6 +81,6 @@ social:
 ## Organizational groups that you belong to (for People widget)
 ##   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - Project managers
 ---
 Souzana Touloumtzi studied Applied Physics at the School of Applied Mathematical and Physical Sciences of the National Technical University of Athens (NTUA) and afterwards completed an MSc in Automatic Control Systems and Robotics at the School of Mechanical Engineering of NTUA in 2016. She has been working as a project manager for European funded research and innovation programmes since 2018. She is currently a project manager and communication specialist at the National Observatory of Athens / Orion Lab.

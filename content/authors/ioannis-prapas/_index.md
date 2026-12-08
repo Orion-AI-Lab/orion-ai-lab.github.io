@@ -19,7 +19,7 @@ last_name: Prapas
 superuser: true
 
 # Role/position
-role: PhD Candidate
+role: PhD, now CEO @ manteo.ai
 
 # Organizations/Affiliations
 organizations:

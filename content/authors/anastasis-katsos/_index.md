@@ -87,7 +87,7 @@ social:
 ## Organizational groups that you belong to (for People widget)
 ##   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - PhD students
 ---
 #
 Anastasis is a PhD candidate at the National Technical University of Athens (NTUA) and a member of the Remote Sensing Lab. He holds a BSc in Informatics and Telematics from the Harokopio University of Athens and an MSc in Geoinformatics from National Technical University of Athens. His research interests are foundation models, multi-modal fusion and domain adaptation in remote sensing applications.

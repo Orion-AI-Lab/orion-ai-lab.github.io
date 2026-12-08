@@ -76,7 +76,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - PhD students
 ---
 
 Graduated from the Physics department of the National and Kapodistrian University of Athens in 2022.

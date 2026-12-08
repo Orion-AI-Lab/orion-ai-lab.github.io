@@ -67,7 +67,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - PhD students
 ---
 
 Christina Diamanti is a PhD candidate at the National Technical University of Athens (NTUA) and a member of the Remote Sensing Lab. Her research focuses on the interpretability and reliability of foundation models for Earth Observation, with particular interests in explainable AI, trustworthy machine learning, and applications to environmental forecasting. She holds an Integrated Master’s degree in Electrical and Computer Engineering from NTUA and has a background in computer science, software engineering, cloud-native systems, and DevOps.

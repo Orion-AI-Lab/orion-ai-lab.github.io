@@ -19,7 +19,7 @@ last_name: Bountos
 superuser: true
 
 # Role/position
-role: PhD Candidate
+role: PhD, now Research Fellow @ ESA Φ-lab
 
 ## Organizations/Affiliations
 #organizations:

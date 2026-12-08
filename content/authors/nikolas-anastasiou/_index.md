@@ -79,7 +79,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - ML engineers
 ---
 
 Nikolaos Anastasiou is an ML Researcher at OrionLab. He holds a combined MSc & BSc degree in Surveying and Geoinformatics Engineering from National Technical University of Athens (NTUA) and he is currently pursuing an MSc degree in Data Science and Machine Learning in School of Electrical and Computer Engineering (NTUA). 

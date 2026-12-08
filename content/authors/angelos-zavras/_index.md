@@ -80,7 +80,7 @@ social:
 ## Organizational groups that you belong to (for People widget)
 ##   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Core team
+  - PhD students
 ---
 #
 Angelos is currently enrolled as a PhD candidate at the Harokopio University of Athens. He is also affiliated with the OrionLab research group, which is associated with the Remote Sensing Lab of the National Technical University of Athens (NTUA) and the National Observatory of Athens (NOA). He holds a BSc in Informatics and Telematics from the Harokopio University of Athens and a MSc from the joint master's program in Data Science from the Institute of Informatics & Telecommunications of the National Centre for Scientific Research Demokritos and the Department of Informatics & Telecommunications of the University of Peloponnese.
