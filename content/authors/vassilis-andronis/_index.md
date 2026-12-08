@@ -27,6 +27,9 @@ organizations:
 
 # Social/Academic Networking
 social:
+  - icon: globe
+    icon_pack: fas
+    link: 'http://users.ntua.gr/andronis'
   - icon: google-scholar
     icon_pack: ai
     link: 'https://scholar.google.com/citations?user=3IZ5sXoAAAAJ'

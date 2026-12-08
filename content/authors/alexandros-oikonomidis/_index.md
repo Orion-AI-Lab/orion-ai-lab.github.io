@@ -44,6 +44,9 @@ education:
 
 # Social/Academic Networking
 social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:aleoikon@iti.gr'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/alexandros-oikonomidis-58b1a3204/'
