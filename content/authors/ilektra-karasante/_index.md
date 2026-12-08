@@ -50,6 +50,9 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
+  - icon: github
+    icon_pack: fab
+    link: 'https://github.com/KarasanteIl'
   - icon: envelope
     icon_pack: fas
     link: 'mailto:ile.karasante@noa.gr'
