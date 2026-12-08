@@ -87,6 +87,6 @@ social:
 ## Organizational groups that you belong to (for People widget)
 ##   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - ML engineers
+  - Remote Sensing & ML engineers
 ---
 Paraskevi Oikonomou holds a diploma of Rural, Surveying and Geoinformatics Engineering from the National Technical University of Athens. Her thesis, in the field of remote sensing, focuses on monitoring and predicting natural regeneration after wildfires in Mediterranean vegetated areas. In 2023, she conducted her internship in the private factor, focusing on Horizon 2020 projects. She joined Orion Lab in 2024.

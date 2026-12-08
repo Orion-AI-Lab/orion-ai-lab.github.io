@@ -15,7 +15,7 @@ sections:
         - Senior & postdoc scientists
         - Project managers
         - PhD students
-        - ML engineers
+        - Remote Sensing & ML engineers
         - Adjunct researchers
         - Alumni
         

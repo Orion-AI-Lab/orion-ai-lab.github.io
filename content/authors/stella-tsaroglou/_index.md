@@ -2,7 +2,7 @@
 # The following command determines whether or not the author
 # has his/her own page, and is listed on the /People/ page.
 _build:
-  render: never
+  render: always
 cascade:
   _build:
     render: never
@@ -12,76 +12,48 @@ cascade:
 title: Stella Tsaroglou
 
 # Full Name (for SEO)
-first_name: Stella 
+first_name: Stella
 last_name: Tsaroglou
 
-# Is this the primary user of the site?
-superuser: true
+superuser: false
 
 # Role/position
 role: Admin Assistant
 
-## Organizations/Affiliations
-#organizations:
-#  - name: Stanford University
-#    url: ''
-#
-## Short bio (displayed in user profile at end of posts)
-#bio: My research interests include distributed robotics, mobile computing and programmable matter.
-#
-#interests:
-#  - Artificial Intelligence
-#  - Computational Linguistics
-#  - Information Retrieval
-#
-#education:
-#  courses:
-#    - course: PhD in Artificial Intelligence
-#      institution: Stanford University
-#      year: 2012
-#    - course: MEng in Artificial Intelligence
-#      institution: Massachusetts Institute of Technology
-#      year: 2009
-#    - course: BSc in Artificial Intelligence
-#      institution: Massachusetts Institute of Technology
-#      year: 2008
-#
-## Social/Academic Networking
-## For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
-##   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-##   form "mailto:your-email@example.com" or "#contact" for contact widget.
-#social:
-#  - icon: envelope
-#    icon_pack: fas
-#    link: 'mailto:test@example.org'
-#  - icon: twitter
-#    icon_pack: fab
-#    link: https://twitter.com/GeorgeCushen
-#  - icon: google-scholar
-#    icon_pack: ai
-#    link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
-#  - icon: github
-#    icon_pack: fab
-#    link: https://github.com/gcushen
-## Link to a PDF of your resume/CV from the About widget.
-## To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-## - icon: cv
-##   icon_pack: ai
-##   link: files/cv.pdf
-#
-## Enter email to display Gravatar (if Gravatar enabled in Config)
-#email: ''
-#
-## Highlight the author in author lists? (true/false)
-#highlight_name: false
-#
-## Organizational groups that you belong to (for People widget)
-##   Set this to `[]` or comment out if you are not using People widget.
+# Organizations/Affiliations
+organizations:
+  - name: Institute of Astronomy, Astrophysics, Space Applications & Remote Sensing, National Observatory of Athens
+    url: 'https://www.astro.noa.gr/en'
+
+interests:
+  - Space Business
+  - Remote Sensing
+  - Geospatial and Satellite Data
+  - Space Applications
+
+education:
+ courses:
+   - course: MSc in Space Science, Technologies and Applications
+     institution: University of the Peloponnese & National Observatory of Athens
+   - course: BSc in Philosophy and History of Science
+     institution: National and Kapodistrian University of Athens
+
+# Social/Academic Networking
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:stella.tsaroglou@noa.gr'
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/stella-tsaroglou-space/'
+
+email: ''
+
+highlight_name: false
+
+# Organizational groups that you belong to (for People widget)
 user_groups:
   - Project managers
 ---
-#
-#Nelson Bighetti is a professor of artificial intelligence at the Stanford AI Lab. His research interests include distributed robotics, mobile computing and programmable matter. He leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
-#
-#Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed neque elit, tristique placerat feugiat ac, facilisis vitae arcu. Proin eget egestas augue. Praesent ut sem nec arcu pellentesque aliquet. Duis dapibus diam vel metus tempus vulputate.
-#
+
+Stella Tsaroglou supports the administration and project management of the lab's research projects at the Institute of Astronomy, Astrophysics, Space Applications & Remote Sensing of the National Observatory of Athens (IAASARS-NOA), which she joined in August 2020 as a research assistant. She holds a BSc in Philosophy and History of Science from the National and Kapodistrian University of Athens and studied in the MSc programme "Space Science, Technologies and Applications" of the University of the Peloponnese and NOA, where she worked on remote sensing projects analysing geospatial data in ArcGIS and processing satellite data with Python, IDL and Matlab. She has experience in managing European programmes, including monitoring their physical and financial progress. Her interests include space business, remote sensing, geospatial and satellite datasets, and space applications.

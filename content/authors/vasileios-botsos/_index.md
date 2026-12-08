@@ -72,7 +72,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - ML engineers
+  - Remote Sensing & ML engineers
 ---
 
 Vasileios Botsos holds a BSc in Informatics and Telematics from  the Harokopio University of Athens and is currently pursuing a MSc in Data Science and Machine Learning at the National Technical University of Athens. He has previous experience in spatiotemporal data classification focused on analyzing and classifying ship trajectories and trajectories in urban environments. He is currently a Machine Learning Researcher at Orion Lab, focusing on inference at the edge for cloud segmentation.
