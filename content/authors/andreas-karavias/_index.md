@@ -19,7 +19,7 @@ last_name: Karavias
 superuser: true
 
 # Role/position
-role: Phd Candidate
+role: PhD Candidate
 
 ## Organizations/Affiliations
 organizations:

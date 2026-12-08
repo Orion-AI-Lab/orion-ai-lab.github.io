@@ -87,7 +87,7 @@ social:
 ## Organizational groups that you belong to (for People widget)
 ##   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Collaborators
+  - Adjunct researchers
 ---
 I am currently a PhD researcher at University of Cambridge and have been collaborating with OrionLab in the context of the ESA project <a href="https://seasfire.hua.gr/">SeasFire</a>.  
 
