@@ -20,7 +20,7 @@ weight: 40
 superuser: true
 #
 # Role/position
-role: PhD, now Senior ML Engineer @ <a href="https://www.core-innovation.com/">Core Innovation</a>
+role: PhD, now Senior ML Engineer @ Core Innovation
 #
 # Organizations/Affiliations
 organizations:
