@@ -1,27 +1,21 @@
 ---
-date: 2024-07-01
+title: "Safety & Security Service"
+subtitle: "Greek National Small Satellite Programme, Axis 3: Safety & Security Service"
+summary: "Wildfire analysis and surveillance products: danger forecasting, active-fire detection, burn scar and severity mapping, and recovery monitoring."
+date: 2024-01-01
+role: "Partner"
+start: 2024
+end: 2029
+funder: "ESA, for the Hellenic Republic"
+grant: "ESA contract 4000145361/24/NL/VA (prime: Planetek Hellas)"
 show_date: false
 show_author: false
-# profile=True shows author
-profile: false    
+profile: false
 _build:
-  # make render never if you don't want the page to open
   render: always
   list: always
-title: "GREEK NATIONAL SATELLITE SPACE PROJECT: AXIS 3 SAFETY AND SECURITY SERVICE"
-links:
-#- icon_pack: fa
- # icon: globe # code, file-pdf
- # name: Website
- # url: https://meditwin-project.eu/
 ---
-GREEK NATIONAL SATELLITE SPACE PROJECT: AXIS 3 SAFETY AND SECURITY SERVICE
 
-- Role:       Partner
-- Period:     2024-2026
-- Funded by:  The European Commission and the Hellenic Republic   
-
-<!--more-->
 Orion Lab is leading the Wildfire Analysis and Surveillance component of the safety and security service, leveraging cutting-edge deep learning (DL) technologies and ultra-high-resolution thermal satellite data from the Greek National Satellite Space Project to tackle wildfires in Greece. Their key contributions include:
 
 1.	Dataset Creation & AI Pipelines
@@ -37,4 +31,3 @@ Orion Lab is leading the Wildfire Analysis and Surveillance component of the saf
     - Burn Scar Mapping: Identifying and mapping areas affected by fires.
     - Fire Severity Mapping: Assessing the intensity of wildfire damage.
     - Restoration and Regeneration Monitoring: Tracking ecosystem recovery after wildfires.
-
