@@ -81,7 +81,7 @@ highlight_name: false
 
 # Organizational groups
 user_groups:
-  - Senior & postdoctoral scientists
+  - Senior & postdoc scientists
 ---
 
 Behnood Rasti is a Senior Research Scientist at the Remote Sensing Laboratory, School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens (NTUA), Greece. He received his PhD in Electrical and Computer Engineering from the University of Iceland in 2014, and his MSc and BSc degrees in Electrical-Electronics Engineering from the University of Guilan, Iran, in 2009 and 2006, respectively.
