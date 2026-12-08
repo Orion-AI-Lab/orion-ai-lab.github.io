@@ -77,9 +77,11 @@
 .rs-funder { border-radius: 1rem; padding: .1rem .6rem .1rem .45rem; }
 .rs-funder--he { color: #35620f; background: #eaf5d3; }
 .rs-funder--h2020 { color: #003a80; background: #e2ecf8; }
-.rs-funder--esa { color: #003247; background: #e0f2fa; i { color: #0098db; } }
+.rs-funder--esa { color: #003247; background: #e0f2fa; }
+.rs-esa { height: 14px; width: auto; }
 .dark {
   .rs-funder--he { color: #c5e1a5; background: rgba(156,204,101,.15); }
   .rs-funder--h2020 { color: #bbdefb; background: rgba(144,202,249,.15); }
   .rs-funder--esa { color: #b3e5fc; background: rgba(129,212,250,.15); }
+  .rs-esa { filter: brightness(0) invert(1); }
 }
