@@ -15,7 +15,7 @@
     {{ with $p.Params.subtitle }}<p class="rs-project__full">{{ . }}</p>{{ end }}
     <ul class="rs-project__meta">
       {{ with $p.Params.role }}<li class="rs-chip rs-chip--role{{ if eq . "Coordinator" }} rs-chip--lead{{ end }}">{{ . }}</li>{{ end }}
-      <li>{{ $p.Params.start }}–{{ $p.Params.end }}</li>
+      <li class="rs-project__date">{{ $p.Params.start }}–{{ $p.Params.end }}</li>
       {{ with $p.Params.funder }}<li>{{ partial "rs_funder.html" . }}</li>{{ end }}
     </ul>
     {{ with $p.Params.summary }}<p class="rs-project__summary">{{ . | markdownify }}</p>{{ end }}
