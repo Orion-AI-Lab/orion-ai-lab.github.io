@@ -1,0 +1,18 @@
+{{- define "main" -}}
+<article class="article">
+  {{ partial "page_header" . }}
+  <div class="article-container">
+    {{ if .Params.role }}
+    <dl class="rs-facts">
+      <div><dt>Our role</dt><dd>{{ .Params.role }}</dd></div>
+      <div><dt>Period</dt><dd>{{ .Params.start }}–{{ .Params.end }}</dd></div>
+      {{ with .Params.funder }}<div><dt>Funded by</dt><dd>{{ partial "rs_funder.html" . }}</dd></div>{{ end }}
+      {{ with .Params.grant }}<div class="rs-facts__wide"><dt>Grant</dt><dd>{{ . }}</dd></div>{{ end }}
+    </dl>
+    {{ end }}
+    <div class="article-style">{{ .Content }}</div>
+    <p class="rs-back"><a href="{{ .Parent.RelPermalink }}">&larr; All projects</a></p>
+    {{ partial "page_footer" . }}
+  </div>
+</article>
+{{- end -}}

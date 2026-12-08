@@ -1,0 +1,29 @@
+{{/* One project row on the Projects page. Context: the project page. */}}
+{{ $p := . }}
+{{ $img := ($p.Resources.ByType "image").GetMatch "*featured*" }}
+<article class="rs-project">
+  <a class="rs-project__logo" href="{{ $p.RelPermalink }}" aria-hidden="true" tabindex="-1">
+    {{ with $img }}
+      {{ $t := .Fit "240x240 webp" }}
+      <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">
+    {{ else }}
+      <span class="rs-project__mono"><i class="fas fa-satellite" aria-hidden="true"></i></span>
+    {{ end }}
+  </a>
+  <div class="rs-project__body">
+    <h3 class="rs-project__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
+    {{ with $p.Params.subtitle }}<p class="rs-project__full">{{ . }}</p>{{ end }}
+    <ul class="rs-project__meta">
+      {{ with $p.Params.role }}<li class="rs-chip rs-chip--role{{ if eq . "Coordinator" }} rs-chip--lead{{ end }}">{{ . }}</li>{{ end }}
+      <li>{{ $p.Params.start }}–{{ $p.Params.end }}</li>
+      {{ with $p.Params.funder }}<li>{{ partial "rs_funder.html" . }}</li>{{ end }}
+    </ul>
+    {{ with $p.Params.summary }}<p class="rs-project__summary">{{ . | markdownify }}</p>{{ end }}
+    <div class="rs-project__links">
+      <a href="{{ $p.RelPermalink }}">Read more</a>
+      {{ range $p.Params.links }}
+        <a href="{{ .url }}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> {{ .name }}</a>
+      {{ end }}
+    </div>
+  </div>
+</article>

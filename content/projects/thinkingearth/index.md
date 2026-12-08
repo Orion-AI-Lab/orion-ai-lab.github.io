@@ -1,29 +1,25 @@
 ---
-date: 2023-12-01
+title: "ThinkingEarth"
+subtitle: "Copernicus Foundation Models for a Thinking Earth"
+summary: "Task-agnostic Copernicus foundation models and a graph representation of the Earth, built with self-supervised learning, causality and explainable AI."
+date: 2024-01-01
+role: "Coordinator"
+start: 2024
+end: 2026
+funder: "Horizon Europe"
+grant: "HORIZON-EUSPA-2022-SPACE-02-55 (RIA), GA 101130544"
 show_date: false
 show_author: false
-# profile=True shows author
-profile: false    
+profile: false
 _build:
-  # make render never if you don't want the page to open
   render: always
   list: always
-title: ThinkingEarth
-date: 2023-12-01
 links:
 - icon_pack: fa
-  icon: globe # code, file-pdf
-  name: Website
-  url: https://www.euspa.europa.eu/thinkingearth-copernicus-foundation-models-thinking-earth 
+  icon: globe
+  name: CORDIS
+  url: https://cordis.europa.eu/project/id/101130544
 ---
-
-ThinkingEarth - Copernicus Foundation Models for a ThinkingEarth 
-
-- Role:       Coordinator 
-- Period:     2024-2026
-- Funded by:  Horizon Europe
-
-<!--more-->
 
 At ThinkingEarth, we view the Earth as a complex unified and interconnected system. To harness the power of Artificial Intelligence (AI), we use cutting-edge techniques, including deep learning, causality, eXplainable AI, and physics-aware Machine Learning. We leverage the predictive abilities of Self-Supervised Learning and Graph Neural Networks to develop task-agnostic Copernicus Foundation Models and a Graph representation model of the Earth. 
 

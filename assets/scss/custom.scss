@@ -1,0 +1,87 @@
+// Projects page (layouts/projects/*). Scoped to .rs-* classes.
+.rs-projects { max-width: 960px; }
+.rs-projects__intro { text-align: center; color: rgba(0,0,0,.65); margin-bottom: 1rem; }
+.rs-projects__group { margin-top: 2.5rem; }
+.rs-projects__heading {
+  font-size: 1.35rem; font-weight: 600; letter-spacing: .02em;
+  padding-bottom: .5rem; margin-bottom: .5rem;
+  border-bottom: 2px solid $sta-primary;
+}
+.rs-projects__count {
+  display: inline-block; font-size: .8rem; font-weight: 600; vertical-align: middle;
+  color: $sta-primary; background: rgba($sta-primary, .08);
+  border-radius: 1rem; padding: .05rem .55rem; margin-left: .35rem;
+}
+.rs-project {
+  display: flex; gap: 1.75rem; align-items: flex-start;
+  padding: 1.5rem 0; border-bottom: 1px solid rgba(0,0,0,.08);
+  &:last-child { border-bottom: 0; }
+}
+.rs-project__logo {
+  flex: 0 0 120px; height: 120px; display: flex; align-items: center; justify-content: center;
+  background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 10px; padding: 10px;
+  img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+}
+.rs-project__mono {
+  font-size: 2.4rem; color: rgba($sta-primary, .35);
+}
+.rs-project__body { flex: 1; min-width: 0; }
+.rs-project__title {
+  font-size: 1.3rem; font-weight: 700; margin: 0 0 .15rem;
+  a { color: inherit; } a:hover { color: $sta-primary; text-decoration: none; }
+}
+.rs-project__full { font-size: .95rem; color: rgba(0,0,0,.6); margin: 0 0 .5rem; line-height: 1.4; }
+.rs-project__meta {
+  list-style: none; padding: 0; margin: 0 0 .6rem; font-size: .85rem; color: rgba(0,0,0,.6);
+  display: flex; flex-wrap: wrap; align-items: center;
+  li + li::before { content: "·"; margin: 0 .5rem; color: rgba(0,0,0,.35); }
+}
+.rs-chip--role {
+  font-weight: 600; color: rgba(0,0,0,.7); background: rgba(0,0,0,.05);
+  border-radius: 1rem; padding: .1rem .6rem;
+}
+.rs-chip--lead { color: $sta-primary; background: rgba($sta-primary, .1); }
+.rs-project__summary { font-size: .98rem; margin: 0 0 .6rem; line-height: 1.55; }
+.rs-project__links {
+  font-size: .85rem; font-weight: 600;
+  a { margin-right: 1.25rem; }
+  i { font-size: .75em; }
+}
+@media (max-width: 575px) {
+  .rs-project { gap: 1rem; }
+  .rs-project__logo { flex-basis: 72px; height: 72px; padding: 6px; }
+  .rs-project__mono { font-size: 1.4rem; }
+}
+// Single project page
+.rs-facts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .75rem 1.5rem;
+  background: rgba($sta-primary, .04); border-left: 3px solid $sta-primary;
+  border-radius: 6px; padding: 1rem 1.25rem; margin: 0 0 2rem;
+  dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: rgba(0,0,0,.5); font-weight: 600; }
+  dd { margin: 0; font-size: .95rem; }
+  .rs-facts__wide { grid-column: 1 / -1; }
+}
+.rs-back { margin-top: 2rem; font-weight: 600; }
+.dark {
+  .rs-project, .rs-project__logo { border-color: rgba(255,255,255,.12); }
+  .rs-project__full, .rs-project__meta, .rs-projects__intro { color: rgba(255,255,255,.65); }
+  .rs-chip--role { color: rgba(255,255,255,.8); background: rgba(255,255,255,.08); }
+  .rs-facts dt { color: rgba(255,255,255,.55); }
+}
+// Funder icons
+.rs-funder {
+  display: inline-flex; align-items: center; gap: .4rem; font-weight: 600;
+  i { font-size: .95em; }
+}
+.rs-eu { width: 21px; height: 14px; flex: none; rect { fill: #003399; } circle { fill: #ffcc00; } }
+.rs-funder { border-radius: 1rem; padding: .1rem .6rem .1rem .45rem; }
+.rs-funder--he { color: #35620f; background: #eaf5d3; }
+.rs-funder--h2020 { color: #003a80; background: #e2ecf8; }
+.rs-funder--esa { color: #003247; background: #e0f2fa; }
+.rs-esa { height: 14px; width: auto; }
+.dark {
+  .rs-funder--he { color: #c5e1a5; background: rgba(156,204,101,.15); }
+  .rs-funder--h2020 { color: #bbdefb; background: rgba(144,202,249,.15); }
+  .rs-funder--esa { color: #b3e5fc; background: rgba(129,212,250,.15); }
+  .rs-esa { filter: brightness(0) invert(1); }
+}

@@ -1,29 +1,25 @@
 ---
-date: 2026-09-01
+title: "PROTEUS"
+subtitle: "The Copernicus Agent for Next-Generation Environmental Intelligence"
+summary: "An AI \"Copernicus Agent\" that links multimodal foundation models, hybrid AI–physics simulation and causal reasoning to turn Copernicus data into actionable environmental intelligence."
+date: 2026-01-01
+role: "Coordinator"
+start: 2026
+end: 2030
+funder: "Horizon Europe"
+grant: "HORIZON-CL4-2025-02-SPACE-45 (RIA), GA 101296397"
 show_date: false
 show_author: false
-# profile=True shows author
-profile: false    
+profile: false
 _build:
-  # make render never if you don't want the page to open
   render: always
   list: always
-title: PROTEUS
-date: 2026-09-01
 links:
 - icon_pack: fa
-  icon: globe # code, file-pdf
-  name: Website
-  url: https://cordis.europa.eu/project/id/101296397 
+  icon: globe
+  name: CORDIS
+  url: https://cordis.europa.eu/project/id/101296397
 ---
-
-PROTEUS: The Copernicus Agent for Next-Generation Environmental Intelligence 
-
-- Role:       Coordinator 
-- Period:     2026-2030
-- Funded by:  Horizon Europe
-
-<!--more-->
 
 PROTEUS pioneers the digital transformation of Copernicus by embedding advanced AI and ML across the full value chain, turning open Earth observation into actionable environmental intelligence. At the centre is the Copernicus Agent, a modular framework that connects multimodal foundation models, hybrid AI–physics simulations, causal reasoning and agentic orchestration into coherent workflows. This next-generation system transforms Copernicus into an interactive knowledge infrastructure that can reason over data, generate forecasts and scenarios, and provide transparent, traceable outputs. 
 

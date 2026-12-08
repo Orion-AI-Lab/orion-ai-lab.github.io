@@ -1,0 +1,28 @@
+{{- define "main" -}}
+{{ partial "page_header.html" . }}
+{{/* Ongoing = ends this year or later. Set `status: completed` or `status: ongoing` in a project to override. */}}
+{{ $year := now.Year }}
+{{ $ongoing := slice }}{{ $done := slice }}
+{{ range .Pages }}
+  {{ $end := int (.Params.end | default 0) }}
+  {{ $st := .Params.status | default (cond (ge $end $year) "ongoing" "completed") }}
+  {{ if eq $st "ongoing" }}{{ $ongoing = $ongoing | append . }}{{ else }}{{ $done = $done | append . }}{{ end }}
+{{ end }}
+<div class="universal-wrapper rs-projects">
+  {{ with .Content }}<div class="article-style rs-projects__intro">{{ . }}</div>{{ end }}
+
+  {{ with $ongoing }}
+  <section class="rs-projects__group">
+    <h2 class="rs-projects__heading">Ongoing <span class="rs-projects__count">{{ len . }}</span></h2>
+    {{ range sort (sort . "Params.end" "desc") "Params.start" "desc" }}{{ partial "rs_project_card.html" . }}{{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $done }}
+  <section class="rs-projects__group">
+    <h2 class="rs-projects__heading">Completed <span class="rs-projects__count">{{ len . }}</span></h2>
+    {{ range sort (sort . "Params.start" "desc") "Params.end" "desc" }}{{ partial "rs_project_card.html" . }}{{ end }}
+  </section>
+  {{ end }}
+</div>
+{{- end -}}
