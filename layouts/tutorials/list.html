@@ -1,0 +1,40 @@
+{{- define "main" -}}
+{{ partial "page_header.html" . }}
+{{/* Tutorials page: entries come from the `tutorials` list in content/tutorials/_index.md. Reuses the Projects card styles. */}}
+<div class="universal-wrapper rs-projects">
+  {{ with .Content }}<div class="article-style rs-projects__intro">{{ . }}</div>{{ end }}
+  <section class="rs-projects__group">
+    {{ $page := . }}
+    {{ range .Params.tutorials }}
+    <article class="rs-project">
+      <a class="rs-project__logo" href="{{ .github }}" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        {{ with and .logo ($page.Resources.GetMatch .logo) }}
+          {{ $t := .Fit "240x240 webp" }}
+          <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">
+        {{ else }}
+          <span class="rs-project__mono"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i></span>
+        {{ end }}
+      </a>
+      <div class="rs-project__body">
+        <h3 class="rs-project__title"><a href="{{ .github }}" target="_blank" rel="noopener">{{ .title }}</a></h3>
+        {{ with .presenters }}<p class="rs-project__full">
+          {{- range $i, $slug := . -}}
+            {{- if $i }}, {{ end -}}
+            {{- with site.GetPage (printf "/authors/%s" $slug) -}}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{- else -}}{{ $slug }}{{- end -}}
+          {{- end -}}
+        </p>{{ end }}
+        <ul class="rs-project__meta">
+          <li class="rs-chip rs-chip--role rs-chip--lead">{{ .event }}</li>
+          <li class="rs-project__date">{{ .date }}{{ with .place }} · {{ . }}{{ end }}</li>
+        </ul>
+        {{ with .summary }}<p class="rs-project__summary">{{ . | markdownify }}</p>{{ end }}
+        <div class="rs-project__links">
+          <a href="{{ .github }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> Material on GitHub</a>
+          {{ with .event_url }}<a href="{{ . }}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Conference page</a>{{ end }}
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+</div>
+{{- end -}}

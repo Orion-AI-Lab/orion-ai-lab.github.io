@@ -28,6 +28,9 @@ main:
   - name: Datasets
     url: category/datasets
     weight: 61    
+  - name: Tutorials
+    url: tutorials
+    weight: 62
   - name : Theses
     url: education/theses
     weight: 70  
