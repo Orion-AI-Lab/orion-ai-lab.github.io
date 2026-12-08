@@ -24,6 +24,8 @@ role: PhD Candidate
 organizations:
   - name: School of Rural, Surveying and Geoinformatics Engineering, National Technical University of Athens
     url: 'https://www.survey.ntua.gr/en/'
+  - name: Institute of Astronomy, Astrophysics, Space Applications & Remote Sensing, National Observatory of Athens
+    url: 'https://www.astro.noa.gr/en'
 
 interests:
   - Urban Digital Twins
@@ -55,4 +57,4 @@ user_groups:
   - PhD students
 ---
 
-Nikolaos Lavdakis is a PhD candidate at the National Technical University of Athens, supervised by Prof. Ioannis Papoutsis, working on optimizing urban photovoltaic and power grid management using digital twins, IoT and satellite data. His earlier research on ray-tracing for urban solar irradiation estimation, carried out at the National Observatory of Athens, was published in Applied Energy and presented at IGARSS 2024. He holds an MSc in Computer Science from the National and Kapodistrian University of Athens and a BSc in Physics from the Aristotle University of Thessaloniki.
+Nikolaos Lavdakis is a PhD candidate at the National Technical University of Athens, supervised by Prof. Ioannis Papoutsis, and a researcher at the National Observatory of Athens, working on optimizing urban photovoltaic and power grid management using digital twins, IoT and satellite data. His research on ray-tracing for urban solar irradiation estimation has been published in Applied Energy and presented at IGARSS 2024. He holds an MSc in Computer Science from the National and Kapodistrian University of Athens and a BSc in Physics from the Aristotle University of Thessaloniki.

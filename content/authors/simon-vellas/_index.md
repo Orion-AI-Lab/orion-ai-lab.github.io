@@ -19,7 +19,7 @@ last_name: Vellas
 superuser: true
 
 # Role/position
-role: Research Associate & PhD Candidate
+role: Aerospace Engineer & PhD Candidate
 
 # Organizations/Affiliations
 organizations:
