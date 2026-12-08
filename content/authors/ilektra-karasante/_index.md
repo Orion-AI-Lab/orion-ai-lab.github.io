@@ -20,7 +20,7 @@ weight: 20
 superuser: true
 
 # Role/position
-role: Data Scientist
+role: Project Manager & Data Scientist
 
 # Organizations/Affiliations
 organizations:
