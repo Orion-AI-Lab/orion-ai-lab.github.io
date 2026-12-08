@@ -53,7 +53,7 @@ education:
 social:
  - icon: envelope
    icon_pack: fas
-   link: 'mara.sdraka@gmail.com'
+   link: 'mailto:mara.sdraka@gmail.com'
  - icon: linkedin
    icon_pack: fab
    link: 'https://www.linkedin.com/in/masdra/'

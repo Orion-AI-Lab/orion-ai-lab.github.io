@@ -20,7 +20,16 @@ organizations:
   - name: Desertification Research Centre (CIDE-CSIC), Valencia
     url: 'https://www.uv.es/cide/'
 
-social: []
+social:
+  - icon: globe
+    icon_pack: fas
+    link: 'https://sites.google.com/view/nuriappm/home'
+  - icon: google-scholar
+    icon_pack: ai
+    link: 'https://scholar.google.es/citations?user=I4RlYToAAAAJ'
+  - icon: orcid
+    icon_pack: ai
+    link: 'https://orcid.org/0009-0004-5395-7858'
 
 email: ''
 

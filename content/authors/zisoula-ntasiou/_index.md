@@ -47,7 +47,10 @@ education:
      year: "1998"
 
 # Social/Academic Networking
-social: []
+social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/zisoula-ntasiou-123448107/'
 
 email: ''
 

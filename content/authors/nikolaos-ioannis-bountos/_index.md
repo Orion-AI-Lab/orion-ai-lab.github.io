@@ -52,9 +52,15 @@ role: PhD, now Research Fellow @ ESA Φ-lab
 ##   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 ##   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
+ - icon: globe
+   icon_pack: fas
+   link: 'https://ngbountos.github.io/'
+ - icon: linkedin
+   icon_pack: fab
+   link: 'https://www.linkedin.com/in/nikolaos-ioannis-bountos-67119812a/'
  - icon: envelope
    icon_pack: fas
-   link: 'bountos@noa.gr'
+   link: 'mailto:bountos@noa.gr'
  - icon: twitter
    icon_pack: fab
    link: https://twitter.com/NikosGiannisB

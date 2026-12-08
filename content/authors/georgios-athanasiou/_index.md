@@ -54,7 +54,7 @@ interests:
 social:
  - icon: envelope
    icon_pack: fas
-   link: 'georgios.athanasiou.ntua@gmail.com'
+   link: 'mailto:georgios.athanasiou.ntua@gmail.com'
  - icon: linkedin
    icon_pack: fab
    link: 'https://www.linkedin.com/in/georgiospathanasiou/'

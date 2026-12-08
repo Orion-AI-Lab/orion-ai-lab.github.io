@@ -27,7 +27,10 @@ organizations:
     url: 'https://www.survey.ntua.gr/en/'
 
 # Social/Academic Networking
-social: []
+social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/danaibournou/'
 
 
 email: ''
