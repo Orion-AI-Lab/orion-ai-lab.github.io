@@ -21,6 +21,9 @@ organizations:
     url: 'https://www.uv.es/cide/'
 
 social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/nuriap-plaza/'
   - icon: globe
     icon_pack: fas
     link: 'https://sites.google.com/view/nuriappm/home'

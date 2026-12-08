@@ -44,6 +44,9 @@ education:
 
 # Social/Academic Networking
 social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/eleni-saka/'
   - icon: globe
     icon_pack: fa
     link: 'https://elenisaka.github.io/'

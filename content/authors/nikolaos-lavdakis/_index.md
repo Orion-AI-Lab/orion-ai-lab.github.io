@@ -47,7 +47,10 @@ education:
      year: "2022"
 
 # Social/Academic Networking
-social: []
+social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/nikos-lavdakis-317109164/'
 
 email: ''
 

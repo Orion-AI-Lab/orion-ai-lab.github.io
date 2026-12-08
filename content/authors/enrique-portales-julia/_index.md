@@ -20,7 +20,10 @@ organizations:
   - name: Universitat de València
     url: 'https://www.uv.es/'
 
-social: []
+social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/kike-portal%C3%A9s/'
 
 email: ''
 
