@@ -28,6 +28,9 @@ organizations:
 
 # Social/Academic Networking
 social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:andronis@central.ntua.gr'
   - icon: globe
     icon_pack: fas
     link: 'http://users.ntua.gr/andronis'
