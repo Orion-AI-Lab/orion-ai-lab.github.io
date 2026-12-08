@@ -9,11 +9,11 @@ cascade:
     list: always
 
 # Display name
-title: Maria Antepli
+title: Maria Adepli
 
 # Full Name (for SEO)
 first_name: Maria
-last_name: Antepli
+last_name: Adepli
 weight: 1000
 
 superuser: false
