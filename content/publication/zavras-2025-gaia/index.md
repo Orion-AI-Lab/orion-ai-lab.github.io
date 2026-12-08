@@ -48,7 +48,7 @@ featured: false
 # Links
 url_pdf: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11364541'
 url_code: 'https://github.com/Orion-AI-Lab/GAIA'
-url_dataset: 'https://huggingface.co/datasets/azavras/GAIA'
+url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
@@ -76,6 +76,8 @@ projects: []
 links:
 - name: URL
   url: https://ieeexplore.ieee.org/document/11364541
+- name: huggingface
+  url: https://huggingface.co/datasets/azavras/GAIA
 ---
 
 Add the **full text** or **supplementary notes** for the publication here using Markdown formatting.
