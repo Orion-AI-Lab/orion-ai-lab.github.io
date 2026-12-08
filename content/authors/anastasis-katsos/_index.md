@@ -14,7 +14,7 @@ title: Anastasis Katsos
 # Full Name (for SEO)
 first_name: Anastasis
 last_name: Katsos
-weight: 1010
+weight: 22
 
 # Is this the primary user of the site?
 superuser: true
