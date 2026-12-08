@@ -6,7 +6,7 @@
     <dl class="rs-facts">
       <div><dt>Our role</dt><dd>{{ .Params.role }}</dd></div>
       <div><dt>Period</dt><dd>{{ .Params.start }}–{{ .Params.end }}</dd></div>
-      {{ with .Params.funder }}<div><dt>Funded by</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with .Params.funder }}<div><dt>Funded by</dt><dd>{{ partial "rs_funder.html" . }}</dd></div>{{ end }}
       {{ with .Params.grant }}<div class="rs-facts__wide"><dt>Grant</dt><dd>{{ . }}</dd></div>{{ end }}
     </dl>
     {{ end }}
