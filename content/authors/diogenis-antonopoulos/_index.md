@@ -14,6 +14,7 @@ title: Diogenis Antonopoulos
 # Full Name (for SEO)
 first_name: Diogenis
 last_name: Antonopoulos
+weight: 1000
 
 # Is this the primary user of the site?
 superuser: true

@@ -14,6 +14,7 @@ title: Ioannis Karamitros
 # Full Name (for SEO)
 first_name: Ioannis
 last_name: Karamitros
+weight: 70
 
 # Is this the primary user of the site?
 superuser: true

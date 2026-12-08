@@ -14,6 +14,7 @@ title: Ilektra Karasante
 # Full Name (for SEO)
 first_name: Ilektra
 last_name: Karasante
+weight: 20
 
 # Is this the primary user of the site?
 superuser: true

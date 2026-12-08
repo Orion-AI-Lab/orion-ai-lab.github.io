@@ -14,6 +14,7 @@ title: Souzana Touloumtzi
 # Full Name (for SEO)
 first_name: Souzana 
 last_name: Touloumtzi
+weight: 10
 
 ## Is this the primary user of the site?
 superuser: true

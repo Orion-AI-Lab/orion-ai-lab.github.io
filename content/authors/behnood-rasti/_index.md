@@ -14,6 +14,7 @@ title: Behnood Rasti
 # Full Name (for SEO)
 first_name: Behnood
 last_name: Rasti
+weight: 10
 
 # Is this the primary user of the site?
 superuser: false

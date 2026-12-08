@@ -14,6 +14,7 @@ title: Spyros Kondylatos
 # Full Name (for SEO)
 first_name: Spyros 
 last_name: Kondylatos
+weight: 1010
 
 # Is this the primary user of the site?
 superuser: true

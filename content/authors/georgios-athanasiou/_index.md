@@ -14,6 +14,7 @@ title: Georgios Athanasiou
 # Full Name (for SEO)
 first_name: Georgios
 last_name: Athanasiou
+weight: 20
 
 # Is this the primary user of the site?
 superuser: true

@@ -14,6 +14,7 @@ title: Vassilis Andronis
 # Full Name (for SEO)
 first_name: Vassilis
 last_name: Andronis
+weight: 30
 
 superuser: false
 

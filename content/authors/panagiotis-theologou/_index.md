@@ -14,6 +14,7 @@ title: Panagiotis Theologou
 # Full Name (for SEO)
 first_name: Panagiotis
 last_name: Theologou
+weight: 50
 
 superuser: false
 

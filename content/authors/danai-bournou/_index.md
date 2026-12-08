@@ -14,6 +14,7 @@ title: Danai Bournou
 # Full Name (for SEO)
 first_name: Danai
 last_name: Bournou
+weight: 40
 
 superuser: false
 

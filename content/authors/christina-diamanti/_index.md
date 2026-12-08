@@ -14,6 +14,7 @@ title: Christina Diamanti
 # Full Name (for SEO)
 first_name: Christina
 last_name: Diamanti
+weight: 50
 
 # Is this the primary user of the site?zaf
 superuser: true

@@ -15,6 +15,7 @@ title: Ioannis Papoutsis
 # Full Name (for SEO)
 first_name: Ioannis
 last_name: Papoutsis
+weight: 10
 
 # Is this the primary user of the site?
 superuser: true

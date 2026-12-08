@@ -14,6 +14,7 @@ title: Panagiotis Kosmopoulos
 # Full Name (for SEO)
 first_name: Panagiotis
 last_name: Kosmopoulos
+weight: 20
 
 # Is this the primary user of the site?
 superuser: true

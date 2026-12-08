@@ -14,6 +14,7 @@ title: Angelos Zavras
 # Full Name (for SEO)
 first_name: Angelos
 last_name: Zavras
+weight: 10
 
 # Is this the primary user of the site?
 superuser: true

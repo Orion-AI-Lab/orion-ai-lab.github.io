@@ -14,6 +14,7 @@ title: Zisoula Ntasiou
 # Full Name (for SEO)
 first_name: Zisoula
 last_name: Ntasiou
+weight: 80
 
 superuser: false
 

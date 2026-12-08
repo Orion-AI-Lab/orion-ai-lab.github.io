@@ -14,6 +14,7 @@ title: Andreas Karavias
 # Full Name (for SEO)
 first_name: Andreas
 last_name: Karavias
+weight: 30
 
 # Is this the primary user of the site?
 superuser: true

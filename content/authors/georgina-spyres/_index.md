@@ -14,6 +14,7 @@ title: Georgina Spyres
 # Full Name (for SEO)
 first_name: Georgina
 last_name: Spyres
+weight: 30
 
 # Is this the primary user of the site?zaf
 superuser: true

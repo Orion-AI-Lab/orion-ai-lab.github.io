@@ -14,6 +14,7 @@ title: Akanksha Ahuja
 # Full Name (for SEO)
 first_name: Akanksha
 last_name: Ahuja
+weight: 1000
 
 # Is this the primary user of the site?
 superuser: true

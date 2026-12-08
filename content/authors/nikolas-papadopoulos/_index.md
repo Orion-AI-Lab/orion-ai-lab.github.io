@@ -14,6 +14,7 @@ title: Nikolas Papadopoulos
 # Full Name (for SEO)
 first_name: Nikolas
 last_name: Papadopoulos
+weight: 20
 
 # Is this the primary user of the site?zaf
 superuser: true

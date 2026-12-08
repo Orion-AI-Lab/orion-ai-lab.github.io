@@ -14,6 +14,7 @@ title: Stella Tsaroglou
 # Full Name (for SEO)
 first_name: Stella
 last_name: Tsaroglou
+weight: 1010
 
 superuser: false
 

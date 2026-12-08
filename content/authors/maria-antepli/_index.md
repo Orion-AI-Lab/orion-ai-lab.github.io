@@ -14,6 +14,7 @@ title: Maria Antepli
 # Full Name (for SEO)
 first_name: Maria
 last_name: Antepli
+weight: 1000
 
 superuser: false
 

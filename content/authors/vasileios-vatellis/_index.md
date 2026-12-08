@@ -14,6 +14,7 @@ title: Vasileios Vatellis
 # Full Name (for SEO)
 first_name: Vasileios
 last_name: Vatellis
+weight: 100
 
 superuser: false
 

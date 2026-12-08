@@ -14,6 +14,7 @@ title: Alexis Apostolakis
 # Full Name (for SEO)
 first_name: Alexis
 last_name: Apostolakis
+weight: 40
 
 # Is this the primary user of the site?zaf
 superuser: true

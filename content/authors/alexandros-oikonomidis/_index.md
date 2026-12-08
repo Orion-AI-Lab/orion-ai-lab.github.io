@@ -14,6 +14,7 @@ title: Alexandros Oikonomidis
 # Full Name (for SEO)
 first_name: Alexandros
 last_name: Oikonomidis
+weight: 90
 
 superuser: false
 

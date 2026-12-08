@@ -14,6 +14,7 @@ title: Simon Vellas
 # Full Name (for SEO)
 first_name: Simon
 last_name: Vellas
+weight: 60
 
 # Is this the primary user of the site?zaf
 superuser: true

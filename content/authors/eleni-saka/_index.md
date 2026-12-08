@@ -14,6 +14,7 @@ title: Eleni Saka
 # Full Name (for SEO)
 first_name: Eleni
 last_name: Saka
+weight: 30
 
 # Is this the primary user of the site?
 superuser: true

@@ -14,6 +14,7 @@ title: Nikolaos Anastasiou
 # Full Name (for SEO)
 first_name: Nikolaos
 last_name: Anastasiou
+weight: 1000
 
 # Is this the primary user of the site?
 superuser: true

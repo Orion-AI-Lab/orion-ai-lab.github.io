@@ -14,6 +14,7 @@ title: Dimitrios Michail
 # Full Name (for SEO)
 first_name: Dimitrios
 last_name: Michail
+weight: 10
 
 # Is this the primary user of the site?
 superuser: true

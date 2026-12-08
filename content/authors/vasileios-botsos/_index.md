@@ -14,6 +14,7 @@ title: Vasileios Botsos
 # Full Name (for SEO)
 first_name: Vasileios
 last_name: Botsos
+weight: 20
 
 # Is this the primary user of the site?zaf
 superuser: true

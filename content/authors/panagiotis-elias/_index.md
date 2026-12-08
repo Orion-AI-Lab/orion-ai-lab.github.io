@@ -14,6 +14,7 @@ title: Panagiotis Elias
 # Full Name (for SEO)
 first_name: Panagiotis
 last_name: Elias
+weight: 30
 
 # Is this the primary user of the site?
 superuser: true

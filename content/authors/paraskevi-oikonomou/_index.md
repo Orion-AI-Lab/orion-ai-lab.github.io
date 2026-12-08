@@ -14,6 +14,7 @@ title: Paraskevi Oikonomou
 # Full Name (for SEO)
 first_name: Paraskevi
 last_name: Oikonomou
+weight: 10
 
 # Is this the primary user of the site?
 superuser: true

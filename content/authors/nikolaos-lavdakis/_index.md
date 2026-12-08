@@ -14,6 +14,7 @@ title: Nikolaos Lavdakis
 # Full Name (for SEO)
 first_name: Nikolaos
 last_name: Lavdakis
+weight: 110
 
 superuser: false
 
