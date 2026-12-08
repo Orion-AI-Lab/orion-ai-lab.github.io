@@ -53,7 +53,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Project managers
+  - Research admin support
 ---
 
 Stella Tsaroglou supports the administration and project management of the lab's research projects at the Institute of Astronomy, Astrophysics, Space Applications & Remote Sensing of the National Observatory of Athens (IAASARS-NOA), which she joined in August 2020 as a research assistant. She holds a BSc in Philosophy and History of Science from the National and Kapodistrian University of Athens and studied in the MSc programme "Space Science, Technologies and Applications" of the University of the Peloponnese and NOA, where she worked on remote sensing projects analysing geospatial data in ArcGIS and processing satellite data with Python, IDL and Matlab. She has experience in managing European programmes, including monitoring their physical and financial progress. Her interests include space business, remote sensing, geospatial and satellite datasets, and space applications.

@@ -16,7 +16,9 @@ sections:
         - Project managers
         - PhD students
         - Remote Sensing & ML engineers
+        - Research admin support
         - Adjunct researchers
+        - Visitors
         - Alumni
         
       sort_by: Params.last_name
