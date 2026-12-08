@@ -1,0 +1,36 @@
+{{- define "main" -}}
+{{ partial "page_header.html" . }}
+{{/* Applications page: one card per folder in content/applications. Reuses the Projects card styles. */}}
+<div class="universal-wrapper rs-projects">
+  {{ with .Content }}<div class="article-style rs-projects__intro">{{ . }}</div>{{ end }}
+  <section class="rs-projects__group">
+    {{ range .Pages.ByWeight }}
+    {{ $img := (.Resources.ByType "image").GetMatch "*featured*" }}
+    <article class="rs-project">
+      <a class="rs-project__logo rs-project__logo--photo" href="{{ .RelPermalink }}" aria-hidden="true" tabindex="-1">
+        {{ with $img }}
+          {{ $t := .Fill "240x240 Center webp" }}
+          <img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">
+        {{ else }}
+          <span class="rs-project__mono"><i class="fas fa-globe-europe" aria-hidden="true"></i></span>
+        {{ end }}
+      </a>
+      <div class="rs-project__body">
+        <h3 class="rs-project__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <ul class="rs-project__meta">
+          {{ with .Params.hazard }}<li class="rs-chip rs-chip--role rs-chip--lead">{{ . }}</li>{{ end }}
+          {{ with .Params.data }}<li class="rs-project__date">{{ . }}</li>{{ end }}
+        </ul>
+        <p class="rs-project__summary">{{ .Summary | plainify | htmlUnescape }}</p>
+        <div class="rs-project__links">
+          <a href="{{ .RelPermalink }}">Read more</a>
+          {{ range .Params.links }}
+            <a href="{{ .url }}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt" aria-hidden="true"></i> {{ .name }}</a>
+          {{ end }}
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </section>
+</div>
+{{- end -}}

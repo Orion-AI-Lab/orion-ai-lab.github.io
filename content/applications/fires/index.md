@@ -9,6 +9,12 @@ _build:
   render: always
   list: always
 title: Fire Hazard Forecasting (FireWatchGreece)
+weight: 1
+hazard: Wildfires
+data: Daily, national scale · explainable AI
+links:
+- name: FireWatchGreece
+  url: https://orion-watch.space.noa.gr/FireWatchGreece/ui/pages/map
 tags: 
   - wildfires
 show_related: true

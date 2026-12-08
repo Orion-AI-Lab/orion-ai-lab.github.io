@@ -9,6 +9,12 @@ _build:
   render: always
   list: always
 title: Volcanic activity monitoring and early unrest detection
+weight: 2
+hazard: Volcanic unrest
+data: Global · Sentinel-1 InSAR · self-supervised DL
+links:
+- name: Paper (IEEE GRSL)
+  url: https://ieeexplore.ieee.org/document/9517282
 date: 2020-12-02
 draft: false
 # links:
