@@ -20,7 +20,7 @@ weight: 1040
 superuser: true
 #
 # Role/position
-role: PhD, now CEO @ manteo.ai
+role: PhD, now Senior ML Engineer @ <a href="https://www.core-innovation.com/">Core Innovation</a>
 #
 # Organizations/Affiliations
 organizations:
