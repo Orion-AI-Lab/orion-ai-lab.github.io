@@ -3,10 +3,10 @@ title: "Hellenic Fire Satellite System"
 subtitle: "Greek National Small Satellite Programme, Axis 1.1: Thermal Space Segment"
 summary: "On-board AI processing of NIR/SWIR and thermal infrared data for fire, cloud and smoke detection, validated on a CubeSat FlatSat testbed."
 date: 2024-01-01
-role: "Partner"
+role: "Subcontractor"
 start: 2024
 end: 2026
-funder: "ESA, for the Hellenic Republic"
+funder: "Greece 2.0 (NextGenerationEU), via ESA"
 grant: "ESA contract 4000144807/24/NL/VA (prime: OroraTech Greece)"
 show_date: false
 show_author: false

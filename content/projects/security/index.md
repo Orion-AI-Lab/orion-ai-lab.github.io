@@ -3,10 +3,10 @@ title: "Safety & Security Service"
 subtitle: "Greek National Small Satellite Programme, Axis 3: Safety & Security Service"
 summary: "Wildfire analysis and surveillance products: danger forecasting, active-fire detection, burn scar and severity mapping, and recovery monitoring."
 date: 2024-01-01
-role: "Partner"
+role: "Subcontractor"
 start: 2024
 end: 2029
-funder: "ESA, for the Hellenic Republic"
+funder: "Greece 2.0 (NextGenerationEU), via ESA"
 grant: "ESA contract 4000145361/24/NL/VA (prime: Planetek Hellas)"
 show_date: false
 show_author: false

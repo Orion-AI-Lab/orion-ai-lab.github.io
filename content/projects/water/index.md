@@ -3,11 +3,11 @@ title: "Water Monitoring Service"
 subtitle: "Greek National Small Satellite Programme, Axis 3: Water Monitoring Service (HELOISA)"
 summary: "Monthly and annual inland water extent maps for Greece from Sentinel-1 and Sentinel-2 data with deep learning."
 date: 2024-01-01
-role: "Co-prime"
+role: "Subcontractor"
 start: 2024
 end: 2029
-funder: "ESA, for the Hellenic Republic"
-grant: "ESA contract 4000145363/24/NL/FFi (prime: TotalView; co-prime: ICCS of NTUA)"
+funder: "Greece 2.0 (NextGenerationEU), via ESA"
+grant: "ESA contract 4000145363/24/NL/FFi (prime: TotalView)"
 show_date: false
 show_author: false
 profile: false
