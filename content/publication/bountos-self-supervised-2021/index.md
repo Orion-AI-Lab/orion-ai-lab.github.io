@@ -26,10 +26,10 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*IEEE Geoscience and Remote Sensing Letters* (IEEE GRSS Article of the Week)'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/LGRS.2021.3104506'
 
 abstract: ''
 

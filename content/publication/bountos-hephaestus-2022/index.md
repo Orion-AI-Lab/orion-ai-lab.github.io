@@ -28,11 +28,10 @@ publication_types:
 - paper-conference
 
 # Publication name and optional abbreviated publication name.
-publication: '*Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
-  Recognition*'
+publication: '*Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops*'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/CVPRW56347.2022.00151'
 
 abstract: ''
 
@@ -41,7 +40,7 @@ summary: ''
 
 tags: []
 
-categories: ['Datasets']
+categories: ['Code', 'Datasets']
 
 
 # Display this page in a list of Featured pages?
@@ -49,7 +48,7 @@ featured: false
 
 # Links
 url_pdf: ''
-url_code: ''
+url_code: 'https://github.com/Orion-AI-Lab/Hephaestus'
 url_dataset: ''
 url_poster: ''
 url_project: ''

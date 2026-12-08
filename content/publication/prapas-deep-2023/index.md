@@ -21,7 +21,7 @@ authors:
 # A YAML list of notes for each author in the above `authors` list
 author_notes: []
 
-date: '2023-10-16'
+date: '2022-12-01'
 
 # Date to publish webpage (NOT necessarily Bibtex publication's date).
 publishDate: '2023-11-06T10:26:25.709474Z'
@@ -29,10 +29,10 @@ publishDate: '2023-11-06T10:26:25.709474Z'
 # Publication type.
 # A single CSL publication type but formatted as a YAML list (for Hugo requirements).
 publication_types:
-- manuscript
+- paper-conference
 
 # Publication name and optional abbreviated publication name.
-publication: '*arXiv*'
+publication: '*NeurIPS 2022 Workshop on Tackling Climate Change with Machine Learning*'
 publication_short: ''
 
 doi: ''

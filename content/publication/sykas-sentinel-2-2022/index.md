@@ -27,10 +27,10 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/JSTARS.2022.3164771'
 
 abstract: ''
 

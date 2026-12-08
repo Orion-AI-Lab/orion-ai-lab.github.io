@@ -11,7 +11,7 @@ publishDate: '2025-09-16T13:44:27.895822Z'
 publication_types:
 - article-journal
 publication: '*ISPRS Journal of Photogrammetry and Remote Sensing*'
-doi: https://doi.org/10.1016/j.isprsjprs.2025.06.019
+doi: '10.1016/j.isprsjprs.2025.06.019'
 abstract: 'Deep Learning (DL) is undergoing a paradigm shift with the emergence of
   foundation models. In this work, we focus on Contrastive Language-Image Pre-training
   (CLIP), a Vision-Language foundation model that achieves high accuracy across various

@@ -29,7 +29,7 @@ publication_types:
 publication: '*2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS*'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/IGARSS47720.2021.9553603'
 
 abstract: ''
 

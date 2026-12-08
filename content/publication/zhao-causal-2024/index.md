@@ -11,8 +11,8 @@ authors:
 date: '2024-03-01'
 publishDate: '2025-09-24T06:28:41.317257Z'
 publication_types:
-- manuscript
-publication: '*arXiv*'
+- paper-conference
+publication: '*ICLR 2024 Workshop on Machine Learning for Remote Sensing (ML4RS)*'
 doi: 10.48550/arXiv.2403.08414
 abstract: Wildfire forecasting is notoriously hard due to the complex interplay of
   different factors such as weather conditions, vegetation types and human activities.

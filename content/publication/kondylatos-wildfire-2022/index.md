@@ -30,7 +30,7 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*Geophysical Research Letters*'
 publication_short: ''
 
 doi: 10.1029/2022GL099368

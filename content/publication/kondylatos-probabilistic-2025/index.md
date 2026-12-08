@@ -7,12 +7,12 @@ authors:
 - Angelos Zavras
 - Gustau Camps-Valls
 - Ioannis Papoutsis
-date: '2025-04-01'
+date: '2025-10-14'
 publishDate: '2025-09-23T08:01:21.334373Z'
 publication_types:
-- manuscript
-publication: '*arXiv*'
-doi: 10.48550/arXiv.2504.03478
+- article-journal
+publication: '*Scientific Reports*'
+doi: 10.1038/s41598-025-19781-2
 abstract: Label noise poses a significant challenge in Earth Observation (EO), often
   degrading the performance and reliability of supervised Machine Learning (ML) models.
   Yet, given the critical nature of several EO applications, developing robust and
@@ -34,5 +34,7 @@ tags:
 - Computer Science - Computer Vision and Pattern Recognition
 links:
 - name: URL
-  url: http://arxiv.org/abs/2504.03478
+  url: https://www.nature.com/articles/s41598-025-19781-2
+- name: arXiv
+  url: https://arxiv.org/abs/2504.03478
 ---

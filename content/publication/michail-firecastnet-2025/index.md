@@ -8,12 +8,12 @@ authors:
 - Spyros Kondylatos
 - Nikolaos Ioannis Bountos
 - Ioannis Papoutsis
-date: '2025-02-01'
+date: '2026-01-01'
 publishDate: '2025-09-24T07:19:43.413835Z'
 publication_types:
-- manuscript
-publication: '*arXiv*'
-doi: 10.48550/arXiv.2502.01550
+- article-journal
+publication: '*Scientific Reports*'
+doi: 10.1038/s41598-025-30645-7
 abstract: With climate change expected to exacerbate fire weather conditions, the
   accurate and timely anticipation of wildfires becomes increasingly crucial for disaster
   mitigation. In this study, we utilize SeasFire, a comprehensive global wildfire
@@ -36,5 +36,7 @@ tags:
 - Computer Science - Artificial Intelligence
 links:
 - name: URL
-  url: http://arxiv.org/abs/2502.01550
+  url: https://www.nature.com/articles/s41598-025-30645-7
+- name: arXiv
+  url: https://arxiv.org/abs/2502.01550
 ---

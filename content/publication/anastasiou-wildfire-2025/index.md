@@ -1,15 +1,15 @@
 ---
-title: Wildfire spread forecasting with Deep Learning
+title: Wildfire Spread Forecasting With Deep Learning
 authors:
 - Nikolaos Anastasiou
 - Spyros Kondylatos
 - Ioannis Papoutsis
-date: '2025-05-01'
+date: '2026-04-01'
 publishDate: '2025-09-24T07:23:04.817650Z'
 publication_types:
-- manuscript
-publication: '*arXiv*'
-doi: 10.48550/arXiv.2505.17556
+- article-journal
+publication: '*IEEE Access* (IEEE GRSS Article of the Week)'
+doi: 10.1109/ACCESS.2026.3679978
 abstract: Accurate prediction of wildfire spread is crucial for effective risk management,
   emergency response, and strategic resource allocation. In this study, we present
   a deep learning (DL)-based framework for forecasting the final extent of burned
@@ -31,5 +31,9 @@ tags:
 - Computer Science - Computer Vision and Pattern Recognition
 links:
 - name: URL
-  url: http://arxiv.org/abs/2505.17556
+  url: https://ieeexplore.ieee.org/document/11471730/
+- name: arXiv
+  url: https://arxiv.org/abs/2505.17556
+url_code: 'https://github.com/Orion-AI-Lab/WildFireSpread'
+categories: ['Code']
 ---

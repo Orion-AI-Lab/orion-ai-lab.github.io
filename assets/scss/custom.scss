@@ -87,3 +87,7 @@
   .rs-funder--esa { color: #b3e5fc; background: rgba(129,212,250,.15); }
   .rs-esa { filter: brightness(0) invert(1); }
 }
+
+// Main menu (top navbar): larger text than the theme default (13.86px).
+.navbar { font-size: 16.5px; }
+.navbar .dropdown-menu { font-size: 15px; }

@@ -27,10 +27,10 @@ publishDate: '2023-11-06T10:26:25.783758Z'
 # Publication type.
 # A single CSL publication type but formatted as a YAML list (for Hugo requirements).
 publication_types:
-- manuscript
+- paper-conference
 
 # Publication name and optional abbreviated publication name.
-publication: '*arXiv*'
+publication: '*NeurIPS 2021 Workshop on Artificial Intelligence for Humanitarian Assistance and Disaster Response*'
 publication_short: ''
 
 doi: ''

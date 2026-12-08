@@ -29,10 +29,10 @@ publication_types:
 - paper-conference
 
 # Publication name and optional abbreviated publication name.
-publication: '*Proceedings of the IEEE/CVF International Conference on Computer Vision* (Best Paper Award)'
+publication: '*Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops* (Best Paper Award, AI+HADR workshop)'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/ICCVW60793.2023.00404'
 
 abstract: ''
 

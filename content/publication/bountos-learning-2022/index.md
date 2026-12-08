@@ -26,10 +26,10 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*IEEE Transactions on Geoscience and Remote Sensing*'
 publication_short: ''
 
-doi: ''
+doi: '10.1109/TGRS.2022.3180891'
 
 abstract: ''
 

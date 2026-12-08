@@ -14,6 +14,8 @@ authors:
 date: '2024-01-01'
 publishDate: '2025-09-16T17:06:01.278328Z'
 publication_types:
-- article-journal
-publication: '*Advances in Neural Information Processing Systems*'
+- paper-conference
+publication: '*Advances in Neural Information Processing Systems* (Datasets and Benchmarks Track)'
+url_code: 'https://github.com/Orion-AI-Lab/KuroSiwo'
+categories: ['Code', 'Datasets']
 ---

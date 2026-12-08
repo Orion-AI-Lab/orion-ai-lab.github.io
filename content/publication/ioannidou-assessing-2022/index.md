@@ -27,10 +27,10 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*Remote Sensing*'
 publication_short: ''
 
-doi: ''
+doi: '10.3390/rs14225739'
 
 abstract: ''
 

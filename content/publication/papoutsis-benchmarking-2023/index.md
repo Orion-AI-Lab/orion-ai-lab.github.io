@@ -27,10 +27,10 @@ publication_types:
 - article-journal
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: '*ISPRS Journal of Photogrammetry and Remote Sensing*'
 publication_short: ''
 
-doi: ''
+doi: '10.1016/j.isprsjprs.2022.11.012'
 
 abstract: ''
 
