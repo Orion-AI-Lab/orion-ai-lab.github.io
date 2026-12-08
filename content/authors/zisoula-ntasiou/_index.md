@@ -48,6 +48,9 @@ education:
 
 # Social/Academic Networking
 social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:zdasiou@icloud.com'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/zisoula-ntasiou-123448107/'

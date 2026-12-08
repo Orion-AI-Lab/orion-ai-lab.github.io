@@ -27,7 +27,10 @@ organizations:
     url: 'https://www.survey.ntua.gr/en/'
 
 # Social/Academic Networking
-social: []
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:maria.adepli@gmail.com'
 
 
 email: ''

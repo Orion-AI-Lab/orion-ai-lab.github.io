@@ -38,7 +38,10 @@ education:
      year: "2026"
 
 # Social/Academic Networking
-social: []
+social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:p.theologou@protonmail.com'
 
 
 email: ''

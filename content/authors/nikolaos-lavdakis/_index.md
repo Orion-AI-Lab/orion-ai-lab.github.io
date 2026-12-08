@@ -48,6 +48,9 @@ education:
 
 # Social/Academic Networking
 social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:nlavdakis@noa.gr'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/nikos-lavdakis-317109164/'

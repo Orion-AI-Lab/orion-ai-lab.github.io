@@ -28,6 +28,9 @@ organizations:
 
 # Social/Academic Networking
 social:
+  - icon: envelope
+    icon_pack: fas
+    link: 'mailto:antaroufogali@gmail.com'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/ada-roufogali-8458641a3/'
