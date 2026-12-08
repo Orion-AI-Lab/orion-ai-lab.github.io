@@ -8,6 +8,7 @@ start: 2026
 end: 2028
 funder: "ESA"
 grant: "ESA (prime contractor: Planetek Hellas)"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

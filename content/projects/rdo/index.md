@@ -7,6 +7,7 @@ role: "Partner"
 start: 2022
 end: 2023
 funder: "Saudi Arabia R&D Office"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

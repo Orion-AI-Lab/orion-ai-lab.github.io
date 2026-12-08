@@ -8,6 +8,7 @@ start: 2020
 end: 2022
 funder: "H2020"
 grant: "H2020-SU-INFRA-2019, GA 883284"
+contacts: ["souzana-touloumtzi", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

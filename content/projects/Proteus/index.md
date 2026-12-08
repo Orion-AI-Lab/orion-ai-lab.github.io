@@ -8,6 +8,7 @@ start: 2026
 end: 2030
 funder: "Horizon Europe"
 grant: "HORIZON-CL4-2025-02-SPACE-45 (RIA), GA 101296397"
+contacts: ["souzana-touloumtzi", "georgina-spyres", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

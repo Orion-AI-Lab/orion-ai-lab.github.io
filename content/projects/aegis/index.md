@@ -8,6 +8,7 @@ start: 2026
 end: 2027
 funder: "Hellenic Centre for Defence Innovation (ELKAK)"
 grant: "Consortium led by NTUA"
+contacts: ["alexis-apostolakis", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

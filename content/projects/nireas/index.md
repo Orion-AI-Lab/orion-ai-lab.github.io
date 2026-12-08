@@ -8,6 +8,7 @@ start: 2026
 end: 2028
 funder: "Greek Ministry of Digital Governance"
 grant: "National Development Programme, MIS 5229516 (beneficiary: Hellenic Space Center, with NKUA and NTUA)"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

@@ -8,6 +8,7 @@ start: 2024
 end: 2029
 funder: "Greece 2.0 (NextGenerationEU), via ESA"
 grant: "ESA contract 4000145361/24/NL/VA (prime: Planetek Hellas)"
+contacts: ["souzana-touloumtzi", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

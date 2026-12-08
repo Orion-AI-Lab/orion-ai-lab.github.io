@@ -8,6 +8,7 @@ start: 2024
 end: 2027
 funder: "Horizon Europe"
 grant: "HORIZON-WIDERA-2023-ACCESS-02-02 (Twinning), GA 101159723"
+contacts: ["ilektra-karasante", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

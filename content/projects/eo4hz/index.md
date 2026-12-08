@@ -7,6 +7,7 @@ role: "Coordinator"
 start: 2020
 end: 2022
 funder: "NOA"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

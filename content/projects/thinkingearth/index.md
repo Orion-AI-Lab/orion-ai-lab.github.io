@@ -8,6 +8,7 @@ start: 2024
 end: 2026
 funder: "Horizon Europe"
 grant: "HORIZON-EUSPA-2022-SPACE-02-55 (RIA), GA 101130544"
+contacts: ["souzana-touloumtzi", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

@@ -8,6 +8,7 @@ start: 2021
 end: 2023
 funder: "H2020"
 grant: "H2020-SPACE, DT-SPACE-25-EO-2020, GA 101004188"
+contacts: ["souzana-touloumtzi", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

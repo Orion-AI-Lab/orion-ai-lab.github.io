@@ -8,6 +8,7 @@ start: 2021
 end: 2025
 funder: "H2020"
 grant: "H2020-LC-GD-1-1-2020, GA 101036926"
+contacts: ["souzana-touloumtzi", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

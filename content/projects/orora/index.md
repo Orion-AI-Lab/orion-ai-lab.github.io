@@ -8,6 +8,7 @@ start: 2024
 end: 2026
 funder: "Greece 2.0 (NextGenerationEU), via ESA"
 grant: "ESA contract 4000144807/24/NL/VA (prime: OroraTech Greece)"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

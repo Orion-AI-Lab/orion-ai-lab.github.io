@@ -7,6 +7,7 @@ role: "Partner"
 start: 2018
 end: 2021
 funder: "UAE University"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

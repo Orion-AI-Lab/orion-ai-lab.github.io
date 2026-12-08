@@ -8,6 +8,7 @@ start: 2025
 end: 2028
 funder: "Interreg NEXT MED"
 grant: "Interreg NEXT MED 2021–2027, A_T_2.2_0517"
+contacts: ["ilektra-karasante", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

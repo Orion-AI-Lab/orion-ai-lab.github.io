@@ -7,6 +7,7 @@ role: "Industry contract"
 start: 2025
 end: 2028
 funder: "OroraTech GmbH"
+contacts: ["ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false

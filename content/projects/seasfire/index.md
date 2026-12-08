@@ -8,6 +8,7 @@ start: 2022
 end: 2024
 funder: "ESA"
 grant: "ESA Future EO-1, contract 4000137165/22/I-DT-lr"
+contacts: ["ilektra-karasante", "ioannis-papoutsis"]
 show_date: false
 show_author: false
 profile: false
