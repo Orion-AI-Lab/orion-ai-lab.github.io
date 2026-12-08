@@ -14,7 +14,7 @@ title: Anastasios Papazafeiropoulos
 # Full Name (for SEO)
 first_name: Anastasios
 last_name: Papazafeiropoulos
-weight: 1020
+weight: 50
 
 # Is this the primary user of the site?zaf
 superuser: true

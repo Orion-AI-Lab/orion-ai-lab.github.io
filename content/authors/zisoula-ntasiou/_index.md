@@ -19,7 +19,7 @@ weight: 80
 superuser: false
 
 # Role/position
-role: PhD Candidate
+role: PhD Student & Fire Colonel @ Hellenic Fire Service
 
 # Organizations/Affiliations
 organizations:

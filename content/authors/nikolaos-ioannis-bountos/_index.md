@@ -14,7 +14,7 @@ title: Nikolaos-Ioannis Bountos
 # Full Name (for SEO)
 first_name: Nikolaos-Ioannis
 last_name: Bountos
-weight: 1000
+weight: 10
 
 # Is this the primary user of the site?
 superuser: true

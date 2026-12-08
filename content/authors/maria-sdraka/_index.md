@@ -14,7 +14,7 @@ title: Maria Sdraka
 # Full Name (for SEO)
 first_name: Maria 
 last_name: Sdraka
-weight: 1040
+weight: 40
 
 ## Is this the primary user of the site?
 superuser: true

@@ -14,7 +14,7 @@ title: Ioannis Prapas
 # Full Name (for SEO)
 first_name: Ioannis
 last_name: Prapas
-weight: 1030
+weight: 30
 
 # Is this the primary user of the site?
 superuser: true
