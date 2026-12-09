@@ -37,6 +37,11 @@ interests:
   - Earth Observation
   - Machine Learning
   - Natural Hazard Monitoring
+  - Foundation & Vision–Language Models for EO
+  - Earth System Deep Learning
+  - Satellite Interferometry & Geohazards
+  - On-board AI for Small Satellites
+  - ML-ready EO Datasets & Benchmarks
 
 education:
  courses:
@@ -96,7 +101,7 @@ user_groups:
 
 I am an electrical and computer engineer with a research focus on Earth Observation and artificial intelligence (AI4EO) through the processing of big volumes of satellite and geospatial data. I lead OrionLab, a research group that has been established in the intersection of NTUA and NOA, my two affiliations.   
 
-I am interested in AI4EO impactful applications, with a focus on Climate Change, natural disasters management, monitoring and forecasting, and earth system sciences.  
+I am interested in AI4EO impactful applications, with a focus on Climate Change, natural disasters management, monitoring and forecasting, and earth system sciences. My current research covers foundation models and vision–language models for Earth Observation; Earth system deep learning for forecasting climate extremes and natural hazards such as wildfires, floods, droughts, heatwaves and volcanic unrest; satellite interferometry for geohazards; on-board AI for small satellites; and large, machine-learning-ready Earth Observation datasets and benchmarks.  
 
 In the past I was involved in the Copernicus programme as the Operations Manager of the Greek node of European Space Agency Hubs that distribute Sentinel data, and 
 as the Copernicus Emergency Management Services Manager for Risk and Recovery. 
