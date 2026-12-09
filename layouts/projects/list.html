@@ -10,6 +10,7 @@
 {{ end }}
 <div class="universal-wrapper rs-projects">
   {{ with .Content }}<div class="article-style rs-projects__intro">{{ . }}</div>{{ end }}
+  {{ partial "rs_project_timeline.html" .Pages }}
 
   {{ with $ongoing }}
   <section class="rs-projects__group">

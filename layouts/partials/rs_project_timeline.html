@@ -1,0 +1,39 @@
+{{/* Gantt-style timeline of projects by start/end year. Context: slice of project pages. Bar label = `acronym` param, else title. */}}
+{{ $pages := . }}
+{{ $min := 9999 }}{{ $max := 0 }}
+{{ range $pages }}
+  {{ $s := int (.Params.start | default 0) }}{{ $e := int (.Params.end | default $s) }}
+  {{ if and $s (lt $s $min) }}{{ $min = $s }}{{ end }}
+  {{ if gt $e $max }}{{ $max = $e }}{{ end }}
+{{ end }}
+{{ $span := float (add (sub $max $min) 1) }}
+{{ $now := now.Year }}
+<section class="rs-tl" aria-label="Projects timeline">
+  <div class="rs-tl__axis" aria-hidden="true">
+    {{ range seq $min $max }}
+      <span class="rs-tl__year{{ if eq . $now }} rs-tl__year--now{{ end }}" style="left:{{ div (mul 100.0 (sub . $min)) $span }}%;width:{{ div 100.0 $span }}%">{{ . }}</span>
+    {{ end }}
+  </div>
+  <div class="rs-tl__rows">
+    {{ range seq $min $max }}<span class="rs-tl__grid" style="left:{{ div (mul 100.0 (sub . $min)) $span }}%" aria-hidden="true"></span>{{ end }}
+    {{ if and (ge $now $min) (le $now $max) }}<span class="rs-tl__now" style="left:{{ div (mul 100.0 (sub (add $now 0.5) $min)) $span }}%" aria-hidden="true"></span>{{ end }}
+    {{ range sort (sort $pages "Params.end") "Params.start" }}
+      {{ $s := int (.Params.start | default $min) }}{{ $e := int (.Params.end | default $s) }}
+      {{ $left := div (mul 100.0 (sub $s $min)) $span }}
+      {{ $img := (.Resources.ByType "image").GetMatch "*featured*" }}
+      <div class="rs-tl__row">
+        <a class="rs-tl__bar{{ if eq .Params.role "Coordinator" }} rs-tl__bar--lead{{ end }}{{ if gt $left 55.0 }} rs-tl__bar--right{{ end }}"
+           href="{{ .RelPermalink }}" style="left:{{ $left }}%;width:{{ div (mul 100.0 (add (sub $e $s) 1)) $span }}%">
+          {{ with $img }}{{ $t := .Fit "64x64 webp" }}<span class="rs-tl__logo"><img src="{{ $t.RelPermalink }}" alt="" loading="lazy"></span>{{ end }}
+          <span class="rs-tl__name">{{ .Params.acronym | default .Title }}</span>
+          <span class="rs-tl__tip" role="tooltip">
+            <strong>{{ .Params.subtitle | default .Title }}</strong>
+            {{ with .Params.funder }}<span class="rs-tl__tipline"><i class="fas fa-euro-sign" aria-hidden="true"></i> {{ . }}</span>{{ end }}
+            <span class="rs-tl__tipline"><i class="far fa-calendar" aria-hidden="true"></i> {{ $s }}–{{ $e }}{{ with .Params.role }} · {{ . }}{{ end }}</span>
+          </span>
+        </a>
+      </div>
+    {{ end }}
+  </div>
+  <p class="rs-tl__legend"><span class="rs-tl__key rs-tl__key--lead"></span> Coordinated by the lab <span class="rs-tl__key"></span> Partner / other role <span class="rs-tl__key rs-tl__key--now"></span> {{ $now }}</p>
+</section>
