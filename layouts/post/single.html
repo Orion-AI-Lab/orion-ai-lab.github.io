@@ -1,0 +1,33 @@
+{{- define "main" -}}
+
+<article class="article">
+
+  {{ partial "page_header" . }}
+
+  <div class="article-container">
+
+    <div class="article-style">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.people }}
+    <div class="rs-contacts">
+      <h3 class="rs-contacts__title">People involved</h3>
+      <ul>
+      {{ range . }}{{ with site.GetPage (printf "authors/%s" .) }}
+        {{ $av := (.Resources.ByType "image").GetMatch "avatar*" }}
+        <li><a href="{{ .RelPermalink }}">
+          {{ with $av }}{{ $t := .Fill "96x96 Center" }}<img src="{{ $t.RelPermalink }}" width="48" height="48" alt="">{{ end }}
+          <span><strong>{{ .Title }}</strong><small>{{ trim (index (split .Params.role "<br>") 0 | plainify) " " }}</small></span>
+        </a></li>
+      {{ end }}{{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    {{ partial "page_footer" . }}
+
+  </div>
+</article>
+
+{{- end -}}
