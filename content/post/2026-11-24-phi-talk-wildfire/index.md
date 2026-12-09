@@ -3,6 +3,7 @@ title: "Φ-talk: Forecasting wildfire danger from days to seasons with machine l
 view: compact
 date: 2026-11-24
 profile: false
+people: ["ioannis-papoutsis"]
 summary: "Don't miss the ESA Φ-talk by RS Lab Assistant Professor Ioannis Papoutsis, exploring how machine learning can help us forecast wildfire danger from days to entire seasons."
 
 ---
