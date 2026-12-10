@@ -61,7 +61,7 @@ social:
    link: 'https://github.com/AndreasKaravias'
  - icon: envelope
    icon_pack: fas
-   link: 'mailto:karavias@certh.gr'
+   link: 'mailto:andreas_karavias@mail.ntua.gr'
  #- icon: globe
  #  icon_pack: fa
  #  link: 'https://akanksha-ahuja.github.io/'

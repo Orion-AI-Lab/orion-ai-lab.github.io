@@ -56,7 +56,7 @@ education:
 social:
  - icon: envelope
    icon_pack: fas
-   link: 'mailto:azavras@noa.gr'
+   link: 'mailto:azavras@mail.ntua.gr'
  #- icon: twitter
  #  icon_pack: fab
  #  link: https://twitter.com/NikosGiannisB

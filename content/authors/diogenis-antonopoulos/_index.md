@@ -61,7 +61,7 @@ social:
  #  link: 'https://akanksha-ahuja.github.io/'
  - icon: envelope
    icon_pack: fas
-   link: 'mailto:diogenis.antonopoulos@gmail.com'
+   link: 'mailto:diogenis_antonopoulos@ntua.gr'
  - icon: github
    icon_pack: fab
    link: 'https://github.com/Luisdio1'

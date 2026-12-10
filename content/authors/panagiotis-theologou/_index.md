@@ -41,7 +41,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:p.theologou@protonmail.com'
+    link: 'mailto:ptheologou@mail.ntua.gr'
 
 
 email: ''
