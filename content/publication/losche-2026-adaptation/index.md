@@ -11,17 +11,17 @@ authors:
 
 author_notes: []
 
-date: '2026-08-05'
+date: '2026-11-12'
 
 publishDate: '2026-12-08T12:00:00Z'
 
 publication_types:
 - paper-conference
 
-publication: '*SPIE Remote Sensing 2026*, Edinburgh, UK (accepted)'
+publication: '*Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII* (SPIE Remote Sensing 2026), Edinburgh, UK'
 publication_short: ''
 
-doi: ''
+doi: '10.1117/12.3116724'
 
 abstract: ''
 
@@ -49,6 +49,8 @@ image:
 
 projects: []
 links:
+- name: URL
+  url: https://doi.org/10.1117/12.3116724
 - name: arXiv
   url: https://arxiv.org/abs/2608.04791
 ---
