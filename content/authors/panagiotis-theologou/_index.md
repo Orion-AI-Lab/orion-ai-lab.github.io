@@ -42,6 +42,9 @@ social:
   - icon: envelope
     icon_pack: fas
     link: 'mailto:ptheologou@mail.ntua.gr'
+  - icon: github
+    icon_pack: fab
+    link: https://github.com/P-Theo
 
 
 email: ''
