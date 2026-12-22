@@ -53,7 +53,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Remote Sensing & ML engineers
+  - Remote Sensing, Space & ML engineers
 ---
 
 Panagiotis Theologou is a research engineer at the Remote Sensing Laboratory of the National Technical University of Athens. He holds a BSc in Informatics and Telematics from the School of Digital Technology of Harokopio University of Athens (2026). His undergraduate thesis, supervised by Prof. Dimitrios Michail, used the Agglomerative Information Bottleneck method to address data sparsity in match analytics for the game League of Legends ([thesis](https://estia.hua.gr/entities/publication/c286dc4c-77e9-4f03-8268-677ba29f0be4)).
